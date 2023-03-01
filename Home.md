@@ -1,6 +1,4 @@
-# Drupal devcontainer sample project
-
-Project demonstrating Drupal 10 [Drupal Devcontainer](https://github.com/alchatti/drupal-devcontainer) project.
+This project demonstrating Drupal 10 [Drupal Devcontainer](https://github.com/alchatti/drupal-devcontainer) project.
 
 | This repo reset with each release, commits reflect the steps taken.
 
